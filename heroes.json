@@ -1,0 +1,79 @@
+{
+  "heroes": [
+    {
+      "id": 1,
+      "name": "Первый герой",
+      "description": "Первый герой в рейтинге!",
+      "element": "fire"
+    },
+    {
+      "id": 2,
+      "name": "Неизвестный герой",
+      "description": "Скрывающийся в тени",
+      "element": "wind"
+    },
+    {
+      "id": 3,
+      "name": "Морской герой",
+      "description": "Как аквамен, но не из DC",
+      "element": "water"
+    },
+    {
+      "id": "64ee40f9-2c97-41b8-816b-56f435201bbf",
+      "name": "hero 2",
+      "description": "asdf af 22  ",
+      "element": "water"
+    },
+    {
+      "id": "224773a7-5641-4739-868c-19a4835a9c9e",
+      "name": "hero 7",
+      "description": "asdf ",
+      "element": "earth"
+    },
+    {
+      "id": "67bd84a4-c6f7-4df9-83e0-4a86b711b359",
+      "name": "asdf",
+      "description": "asdfasf",
+      "element": "fire"
+    },
+    {
+      "id": "13a2954e-03ac-41af-af77-707911313bbf",
+      "name": "hero 3",
+      "description": "fire fire",
+      "element": "fire"
+    },
+    {
+      "id": "a60dbb96-abed-40f4-8d48-0041bc345f46",
+      "name": "hero 4",
+      "description": "earth",
+      "element": "earth"
+    }
+  ],
+  "filters": [
+    {
+      "name": "all",
+      "label": "Все",
+      "className": "btn-outline-dark"
+    },
+    {
+      "name": "fire",
+      "label": "Огонь",
+      "className": "btn-danger"
+    },
+    {
+      "name": "water",
+      "label": "Вода",
+      "className": "btn-primary"
+    },
+    {
+      "name": "wind",
+      "label": "Ветер",
+      "className": "btn-success"
+    },
+    {
+      "name": "earth",
+      "label": "Земля",
+      "className": "btn-secondary"
+    }
+  ]
+}
